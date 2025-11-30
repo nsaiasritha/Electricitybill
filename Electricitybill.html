@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electricity Bill Calculator</title>
+    <link rel="stylesheet" type="text/css" href="Electricitybill.css">
+</head>
+<body>
+    <h1>Electricity Bill Calculator</h1>
+    <h2>N Aasritha-2500030032</h2>
+    <h3>Current Tarrif Slabs</h3>
+
+    <table border="1" style="margin-left: auto; margin-right: auto;">
+        <tr>
+            <th>Units</th>
+            <th>Rate per Unit</th>
+        </tr>
+        <tr>
+            <td>0-100</td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td>101-200</td>
+            <td>7</td>
+        </tr>
+        <tr>
+            <td>200+</td>
+            <td>10</td>
+        </tr>
+    </table>
+
+    <h4>Enter Units Consumed:</h4>
+    <div class="input-section">
+        <input id="num1" class="input-box" type="number" placeholder="Enter total units">
+        <button class="btn" onclick="calculateBill()">Calculate</button>
+    </div>
+
+    <p id="result"></p>
+
+    <script src="Electricitybill.js"></script>
+</body>
+</html>
